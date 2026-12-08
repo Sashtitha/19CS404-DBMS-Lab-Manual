@@ -7,7 +7,7 @@ To understand and implement procedures and functions in PL/SQL for performing va
 
 ## THEORY
 
-PL/SQL (Procedural Language/SQL) extends SQL by adding procedural constructs like variables, conditions, loops, procedures, and functions. Procedures and functions are subprograms that help modularize the code and improve reusability.
+PL/SQL (Procedural Language/SQL) extends SQL  by adding procedural constructs like variables, conditions, loops, procedures, and functions. Procedures and functions are subprograms that help modularize the  code and improve reusability.
 
 ### **Procedure**
 A PL/SQL **procedure** is a subprogram that performs a specific action. It does not return a value directly but can return values using `OUT` parameters.
@@ -28,7 +28,7 @@ EXEC procedure_name(arguments);
 ```
 
 ### **Function**
-A PL/SQL **function** is a subprogram that returns a single value using the RETURN keyword.
+A PL/SQL **function** is a subprogram that returns  a single value using the RETURN keyword.
 
 ```sql
 CREATE OR REPLACE FUNCTION function_name (parameters)
@@ -48,7 +48,7 @@ SELECT function_name(arguments) FROM DUAL;
 
 Key Differences:
 
--A procedure does not return a value, whereas a function must return a value.
+-A procedure does not return a value, whereas  a function must return a value.
 -Functions can be called from SQL queries, procedures cannot (in most cases).
 
 ## 1. Write a PL/SQL Procedure to Find the Square of a Number
@@ -84,7 +84,7 @@ Factorial of 5 is 120
 ### Steps:
 - Create a procedure named `check_even_odd`.
 - Accept an input parameter.
-- Use the `MOD` function to check if the number is divisible by 2.
+- Use the `MOD` function to check if the number  is divisible by 2.
 - Display whether it is Even or Odd using `DBMS_OUTPUT.PUT_LINE`.
 
 **Expected Output:**  
